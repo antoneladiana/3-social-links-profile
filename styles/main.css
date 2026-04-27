@@ -1,0 +1,128 @@
+/* ========================================================================
+   GLOBAL STYLES
+======================================================================== */
+
+/* Variables */
+:root {
+  --color-grey-900: #141414;
+  --color-grey-800: #1f1f1f;
+  --color-grey-700: #333333;
+  --color-green: #c4f82a;
+  --color-white: #ffffff;
+  --color-attribution: hsl(228, 45%, 44%);
+  --font-text-preset-1: 700 24px/1.5 "Inter", sans-serif;
+  --font-text-preset-2: 400 14px/1.5 "Inter", sans-serif;
+  --font-text-preset-2-bold: 700 14px/1.5 "Inter", sans-serif;
+  --spacing-300: 1.5rem;
+  --spacing-200: 1rem;
+  --spacing-150: 0.75rem;
+  --spacing-100: 0.5rem;
+}
+
+/* Scroll behavior */
+@media screen and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--color-grey-900);
+}
+
+/* ========================================================================
+    COMPONENTS
+======================================================================== */
+
+/* Main */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: clamp(20.4375rem, 19.1831rem + 5.3521vw, 24rem);
+  padding: clamp(1.5rem, 1.1479rem + 1.5023vw, 2.5rem);
+  gap: var(--spacing-300);
+  text-align: center;
+  border-radius: var(--spacing-150);
+  background-color: var(--color-grey-800);
+  color: var(--color-white);
+}
+
+/* Image */
+.card__image {
+  width: 5.5rem;
+  height: auto;
+  border-radius: 100%;
+}
+
+/* Identifier */
+.card__identifier {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card__name {
+  font: var(--font-text-preset-1);
+}
+
+.card__location {
+  color: var(--color-green);
+  font: var(--font-text-preset-2-bold);
+}
+
+/* Description */
+.card__description {
+  font: var(--font-text-preset-2);
+}
+
+/* Skills */
+.card__skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-200);
+  align-self: stretch;
+  text-align: center;
+  font: var(--font-text-preset-2-bold);
+}
+
+.card__skill {
+  border-radius: var(--spacing-100);
+  background-color: var(--color-grey-700);
+}
+
+.card__skill:hover,
+.card__skill:active {
+  background-color: var(--color-green);
+  color: var(--color-grey-900);
+}
+
+.card__skill a {
+  display: block;
+  padding: var(--spacing-150) 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Footer */
+.attribution {
+  text-align: center;
+  font-size: 0.6875rem;
+  color: var(--color-white);
+}
+.attribution a {
+  color: var(--color-attribution);
+}
+
+.attribution a:hover,
+.attribution a:active {
+  text-decoration: none;
+}
