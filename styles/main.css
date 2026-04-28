@@ -94,26 +94,30 @@ main {
   font: var(--font-text-preset-2-bold);
 }
 
-.card__skill {
+.card__skill a {
+  display: block;
+  padding: var(--spacing-150) 0;
   border-radius: var(--spacing-100);
+  text-decoration: none;
   background-color: var(--color-grey-700);
+  color: inherit;
 }
 
-.card__skill:hover,
-.card__skill:active {
+.card__skill a:hover,
+.card__skill a:active {
   background-color: var(--color-green);
   color: var(--color-grey-900);
+  border-radius: var(--spacing-100);
 }
 
 .card__skills a:focus-visible {
   outline: none;
+
+  /* Fallback for older browsers: semi-transparent green using rgba */
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.45);
+  background: rgba(34, 197, 94, 0.08);
+
+  /* Modern preferred value: color-mix will override in supporting browsers */
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-green), transparent 55%);
   background: color-mix(in srgb, var(--color-green), transparent 92%);
-}
-
-.card__skill a {
-  display: block;
-  padding: var(--spacing-150) 0;
-  text-decoration: none;
-  color: inherit;
 }
