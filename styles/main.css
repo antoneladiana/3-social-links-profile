@@ -110,7 +110,7 @@ main {
   border-radius: var(--spacing-100);
 }
 
-.card__skills a:focus-visible {
+.card__skill a:focus-visible {
   outline: none;
 
   /* Fallback for older browsers: semi-transparent green using rgba */
